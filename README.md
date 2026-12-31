@@ -2,12 +2,9 @@
 
 Simulador de vida en 3D para Android. Lleva a una familia: su casa, sus trabajos, sus líos y una ciudad junto al río.
 
-**Descargar:** [La_Familia.apk](https://github.com/Cimentacion/la-familia/releases/download/latest/La_Familia.apk)
+El juego se instala una vez y luego se actualiza solo: baja lo que ha cambiado de la rama `descargas`. La partida se conserva.
 
-Se instala una vez y luego el juego se actualiza solo, bajando lo que ha cambiado. La partida se conserva.
-La release «novedades» son los trozos que usa el juego para actualizarse: no hace falta bajar nada de ahí.
-
-Aquí solo están las descargas, no el proyecto.
+Aquí solo están los archivos de las actualizaciones, no el proyecto.
 
 ## Créditos
 
