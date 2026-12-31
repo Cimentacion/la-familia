@@ -1,0 +1,1 @@
+Archivos que usa el juego para actualizarse solo. No hace falta bajar nada de aqui.
